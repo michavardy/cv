@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cover Letter</title>
+    <style>
+        @page {
+            size: 210mm 297mm;
+            margin: 0;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.4;
+            width: 210mm;
+            min-height: 297mm;
+            margin: 0;
+            padding: 15mm;
+            color: #333;
+            font-size: 10pt;
+            box-sizing: border-box;
+        }
+
+        .header {
+            margin-bottom: 8mm;
+        }
+
+        .date {
+            color: #666;
+            margin-bottom: 6mm;
+        }
+
+        .content {
+            margin-bottom: 6mm;
+        }
+
+        .signature {
+            margin-top: 8mm;
+        }
+
+        p {
+            margin-bottom: 4mm;
+        }
+
+        h1 {
+            font-size: 14pt;
+            margin-bottom: 4mm;
+        }
+
+        .bullet-points {
+            margin: 4mm 0;
+            padding-left: 4mm;
+        }
+
+        .bullet-points li {
+            margin-bottom: 2mm;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Cover Letter</h1>
+        <div class="date" id="currentDate"></div>
+    </div>
+
+    <div class="content">
+        <p>Dear Hiring Team,</p>
+
+        <p>I'm excited to apply for the Senior Data Scientist position. With 7+ years in ML and AI, I've built and deployed several successful AI agents and RAG systems that have made a real impact.</p>
+
+        <p>Here's what I bring to the table:</p>
+        
+        <ul class="bullet-points">
+            <li>Built an LLM RAG Agent at Tufin that transformed how we handle security policies by smartly processing our knowledge base</li>
+            <li>Developed AI agents that actually work in production, not just in theory</li>
+            <li>Created systems that combine advanced embeddings with RAG to solve real business problems</li>
+            <li>Led projects from idea to deployment, working with both technical and business teams</li>
+        </ul>
+
+        <p>What makes me a good fit for this role:</p>
+
+        <ul class="bullet-points">
+            <li>Hands-on experience with LLMs, RAG, and embedding technologies</li>
+            <li>Strong track record of building and validating AI systems that work reliably</li>
+            <li>Experience across the full ML spectrum - from traditional ML to cutting-edge GenAI</li>
+            <li>Ability to explain complex AI concepts in simple terms</li>
+        </ul>
+
+        <p>I'm particularly interested in this role because it combines my passion for AI innovation with the chance to make a real business impact. I love turning complex AI concepts into practical solutions that people can actually use.</p>
+
+        <p>I'd love to chat about how my experience could help your team. Thanks for considering my application!</p>
+    </div>
+
+    <div class="signature">
+        <p>Best regards,</p>
+        <p>[Your Name]</p>
+    </div>
+
+    <script>
+        function formatDate(date) {
+            const months = [
+                'January', 'February', 'March', 'April', 'May', 'June',
+                'July', 'August', 'September', 'October', 'November', 'December'
+            ];
+            return `${months[date.getMonth()]} ${date.getDate()}, ${date.getFullYear()}`;
+        }
+
+        document.getElementById('currentDate').textContent = formatDate(new Date());
+    </script>
+</body>
+</html> 

@@ -2,696 +2,132 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Micha Vardy - CV</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Letter of Recommendation - Micha Vardy</title>
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        @page {
-            margin: 0;
-            padding: 0;
-            size: 210mm 297mm;
-        }
-
-        html, body {
-            margin: 0;
-            padding: 0;
-            width: 210mm;
-            height: 297mm;
-            overflow: hidden;
-        }
-
         body {
-            font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
-            line-height: 1.4;
-            color: #222;
-            background: #f6f8fa;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 16px;
+            line-height: 1.6;
+            margin: 50px;
+            color: #000;
         }
-
-        .cv-container {
-            display: flex;
-            width: 210mm;
-            height: 297mm;
-            margin: 0;
-            padding: 0;
-            box-shadow: none;
-            border-radius: 0;
-            overflow: hidden;
-            background: #fff;
-            position: fixed;
-            left: 0;
-            right: 0;
-            top: 0;
-            bottom: 0;
+        .letter-header {
+            margin-bottom: 30px;
         }
-
-        .sidebar {
-            background-color: #1e3a5f;
-            color: white;
-            width: 70mm;
-            padding: 25px 20px;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            flex-shrink: 0;
+        .letter-header p {
+            margin: 2px 0;
         }
-
-        .main-content {
-            flex: 1;
-            padding: 25px 30px;
-            background: #f9fbfd;
-            overflow-y: auto;
-            width: 140mm;
-        }
-
-        .profile-img {
-            width: 60px;
-            height: 60px;
-            border-radius: 50%;
-            margin-bottom: 15px;
-            background-color: #e0e7ef;
-        }
-
-        .name {
-            font-size: 24px;
-            font-weight: 700;
-            margin-bottom: 4px;
-            letter-spacing: 0.5px;
-        }
-
-        .title {
-            font-size: 14px;
-            color: #a0c4e8;
+        .recipient {
             margin-bottom: 20px;
-            font-weight: 600;
         }
-
-        .section-title {
-            font-size: 15px;
-            font-weight: 600;
-            margin-bottom: 12px;
-            color: #fff;
-            border-bottom: 1px solid rgba(255,255,255,0.2);
-            padding-bottom: 5px;
-            letter-spacing: 0.5px;
-        }
-
-        .main-section-title {
-            font-size: 18px;
-            font-weight: 600;
-            margin-bottom: 15px;
-            color: #1e3a5f;
-            border-bottom: 1px solid #e0e7ef;
-            padding-bottom: 5px;
-            letter-spacing: 0.5px;
-        }
-
-        .contact-info {
+        .greeting {
             margin-bottom: 20px;
-            width: 100%;
         }
-
-        .contact-item {
-            margin-bottom: 6px;
-            font-size: 12px;
+        .content p {
+            margin-bottom: 16px;
         }
-
-        .contact-label {
-            font-weight: 600;
-            margin-right: 6px;
-        }
-
-        .social-icons {
-            display: flex;
-            gap: 8px;
-            margin-top: 10px;
-        }
-
-        .social-icon {
-            width: 28px;
-            height: 28px;
-            background-color: #2d4a6b;
-            border-radius: 6px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            text-decoration: none;
-            transition: background-color 0.2s;
-        }
-
-        .social-icon:hover {
-            background-color: #3a7bd5;
-        }
-
-        .social-icon i {
-            font-size: 14px;
-        }
-
-        .skills-section {
+        .publications {
+            margin-left: 20px;
             margin-bottom: 20px;
-            width: 100%;
         }
-
-        .skill-item {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 6px;
-            font-size: 13px;
-        }
-
-        .skill-years {
-            background-color: #3a7bd5;
-            color: #fff;
-            padding: 3px 12px;
-            border-radius: 16px;
-            font-size: 12px;
-            font-weight: 600;
-            min-width: 70px;
-            text-align: center;
-        }
-
-        .frameworks-list, .tools-list, .software-skills-list {
-            font-size: 13px;
-            line-height: 1.5;
-            padding-left: 0;
-            margin: 0;
-        }
-
-        .frameworks-list li, .tools-list li, .software-skills-list li {
-            list-style: none;
-            margin-bottom: 4px;
-            padding-left: 16px;
-            position: relative;
-        }
-
-        .frameworks-list li::before, .tools-list li::before, .software-skills-list li::before {
-            content: "";
-            display: inline-block;
-            width: 6px;
-            height: 6px;
-            background: #3a7bd5;
-            border-radius: 50%;
-            margin-right: 8px;
-            position: absolute;
-            left: 0;
-            top: 8px;
-        }
-
-        .job {
-            margin-bottom: 15px;
-            background: #fff;
-            border-radius: 6px;
-            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
-            padding: 12px 15px;
-        }
-
-        .job-header {
-            display: flex;
-            align-items: flex-start;
+        .publications li {
             margin-bottom: 8px;
         }
-
-        .date-logo-container {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            margin-right: 12px;
+        .signature {
+            margin-top: 40px;
         }
-
-        .job-dates {
-            background-color: #1e3a5f;
-            color: white;
-            padding: 4px 10px;
-            border-radius: 5px;
-            font-size: 11px;
-            font-weight: 600;
-            min-width: 70px;
-            text-align: center;
-        }
-
-        .company-logo {
-            width: 36px;
-            height: 36px;
-            border-radius: 4px;
-            overflow: hidden;
-            background: white;
-            margin-top: 4px;
-        }
-
-        .company-logo img {
-            width: 100%;
-            height: 100%;
-            object-fit: contain;
-            padding: 1px;
-        }
-
-        .job-info {
-            flex: 1;
-        }
-
-        .job-title {
-            font-size: 15px;
-            font-weight: 700;
-            color: #1e3a5f;
-            margin-bottom: 2px;
-        }
-
-        .company {
-            font-size: 13px;
-            color: #3a7bd5;
-            margin-bottom: 6px;
-            font-weight: 600;
-        }
-
-        .company a {
-            color: #3a7bd5;
+        a {
+            color: #0645AD;
             text-decoration: none;
         }
-
-        .company a:hover {
-            text-decoration: underline;
-        }
-
-        @media print {
-            .company a {
-                color: #3a7bd5 !important;
-                text-decoration: none !important;
-            }
-        }
-
-        .job-description {
-            font-size: 11px;
-            line-height: 1.3;
-            margin-left: 0;
-            list-style-type: disc;
-            padding-left: 15px;
-        }
-
-        .job-description li {
-            margin-bottom: 2px;
-        }
-
-        .education-item {
-            margin-bottom: 12px;
-            background: #fff;
-            border-radius: 6px;
-            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
-            padding: 12px 15px;
-        }
-
-        .education-header {
-            display: flex;
-            align-items: center;
-            margin-bottom: 0;
-        }
-
-        .education-icon {
-            width: 32px;
-            height: 32px;
-            margin-right: 15px;
-            background-color: #fff;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            overflow: hidden;
-        }
-
-        .education-icon img {
-            width: 100%;
-            height: 100%;
-            object-fit: contain;
-            padding: 4px;
-        }
-
-        .education-info h3 {
-            font-size: 15px;
-            margin-bottom: 2px;
-        }
-
-        .education-info p {
-            font-size: 12px;
-            margin-bottom: 1px;
-        }
-
-        .cert-card {
-            background: #fff;
-            border: 1px solid #e0e7ef;
-            border-radius: 6px;
-            padding: 8px 10px;
-            margin-bottom: 6px;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .cert-logo {
-            width: 20px;
-            height: 20px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            overflow: hidden;
-        }
-
-        .cert-logo img {
-            width: 100%;
-            height: 100%;
-            object-fit: contain;
-        }
-
-        .cert-info h3 {
-            font-size: 12px;
-            margin-bottom: 1px;
-        }
-
-        .cert-info p {
-            font-size: 10px;
-            margin-bottom: 1px;
-            color: #666;
-        }
-
-        .cert-info .cert-year {
-            font-size: 9px;
-            color: #888;
-        }
-
-        .publications-list {
-            font-size: 11px;
-            line-height: 1.3;
-            margin-top: 8px;
-        }
-
-        .publications-list li {
-            margin-bottom: 4px;
-            padding-left: 12px;
-            position: relative;
-        }
-
-        .publications-list li::before {
-            content: "•";
-            position: absolute;
-            left: 0;
-            color: #3a7bd5;
-        }
-
-        .publications-list a {
-            color: #3a7bd5;
-            text-decoration: none;
-            font-weight: 500;
-        }
-
-        .publications-list a:hover {
-            text-decoration: underline;
-        }
-
-        .publications-list .venue {
-            color: #666;
-            font-size: 10px;
-            margin-left: 4px;
-        }
-
-        .projects-list {
-            font-size: 11px;
-            line-height: 1.3;
-            margin-top: 8px;
-        }
-
-        .project-item {
-            margin-bottom: 8px;
-            background: #fff;
-            border-radius: 6px;
-            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
-            padding: 8px 12px;
-        }
-
-        .project-header {
-            display: flex;
-            align-items: center;
-            margin-bottom: 4px;
-        }
-
-        .project-icon {
-            width: 32px;
-            height: 32px;
-            margin-right: 12px;
-            background-color: #fff;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            overflow: hidden;
-        }
-
-        .project-icon img {
-            width: 100%;
-            height: 100%;
-            object-fit: contain;
-            padding: 2px;
-        }
-
-        .project-info h3 {
-            font-size: 13px;
-            margin-bottom: 1px;
-        }
-
-        .project-info p {
-            font-size: 11px;
-            margin-bottom: 0;
-            color: #666;
-        }
-
-        .project-info a {
-            color: #3a7bd5;
-            text-decoration: none;
-            font-weight: 500;
-        }
-
-        .project-info a:hover {
+        a:hover {
             text-decoration: underline;
         }
     </style>
 </head>
 <body>
-    <div class="cv-container">
-        <div class="sidebar">
-            <img src="http://172.24.240.1:8000/face.svg" alt="Micha Vardy" class="profile-img">
-            <h1 class="name">Micha Vardy</h1>
-            <p class="title">ML / AI Developer</p>
 
-            <div class="contact-info">
-                <h2 class="section-title">Contact Information</h2>
-                <div class="contact-item">
-                    <span class="contact-label">Email:</span>
-                    <span>michavardy@gmail.com</span>
-                </div>
-                <div class="contact-item">
-                    <span class="contact-label">Phone:</span>
-                    <div style="display: inline-block; vertical-align: top;">
-                        <span>+972542440476</span><br>
-                        <span>&nbsp;&nbsp;&nbsp;054-244-0476</span>
-                    </div>
-                </div>
+<div class="letter-header">
+    <p><strong>Letter of Recommendation</strong></p>
+    <p>From: Natav Yatom, Head of R&D, Plasan</p>
+    <p>To: Admissions Committee</p>
+    <p>Date: 25.01.2026</p>
+</div>
 
-                <div class="contact-item">
-                    <span class="contact-label">Address:</span>
-                    <span>Mozer Yaakov 3, Tel Aviv</span>
-                </div>
-                <div class="social-icons">
-                    <a href="https://www.linkedin.com/in/micha-vardy-b4040ab7/" class="social-icon" target="_blank">
-                        <i class="fab fa-linkedin-in"></i>
-                    </a>
-                    <a href="https://github.com/michavardy" class="social-icon" target="_blank">
-                        <i class="fab fa-github"></i>
-                    </a>
-                    <a href="https://michavardy.github.io/" class="social-icon" target="_blank">
-                        <i class="fas fa-blog"></i>
-                    </a>
-                </div>
-            </div>
+<div class="recipient">
+    <p>Dear Members of the Admissions Committee,</p>
+</div>
 
-            <div class="skills-section">
-                <h2 class="section-title">Software Experience</h2>
-                <div class="skill-item">
-                    <span>Python</span>
-                    <span class="skill-years">10 Years</span>
-                </div>
-                <div class="skill-item">
-                    <span>JavaScript/TypeScript</span>
-                    <span class="skill-years">7 Years</span>
-                </div>
-                <div class="skill-item">
-                    <span>LS-DYNA</span>
-                    <span class="skill-years">4 Years</span>
-                </div>
-                <div class="skill-item">
-                    <span>Abaqus</span>
-                    <span class="skill-years">3 Years</span>
-                </div>
-                <div class="skill-item">
-                    <span>ANSYS Mechanical</span>
-                    <span class="skill-years">3 Years</span>
-                </div>
-                <div class="skill-item">
-                    <span>HyperMesh (Altair)</span>
-                    <span class="skill-years">3 Years</span>
-                </div>
-                <div class="skill-item">
-                    <span>SolidWorks / CATIA </span>
-                    <span class="skill-years">6 Years</span>
-                </div>
-                <div class="skill-item">
-                    <span>MATLAB / Simulink</span>
-                    <span class="skill-years">5 Years</span>
-                </div>
-            </div>
-            
-            <div class="skills-section">
-                <h2 class="section-title">CAE & Simulation Tools</h2>
-                <ul class="frameworks-list">
-                    <li>Finite Element Analysis (FEA) & Multi-Physics Simulations</li>
-                    <li>Nonlinear Dynamics & Impact Analysis</li>
-                    <li>Structural & Vibration Analysis</li>
-                    <li>Material Modeling (Composite & Metal Behavior)</li>
-                    <li>Explicit and Implicit Solvers (LS-DYNA, Abaqus Explicit/Standard)</li>
-                    <li>Mesh Generation & Optimization (HyperMesh, ANSA)</li>
-                    <li>Experimental Validation & Test Correlation</li>
-                </ul>
-            </div>
-            
-            <div class="skills-section">
-                <h2 class="section-title">CAD & Design Tools</h2>
-                <ul class="tools-list">
-                    <li>3D CAD Design (SolidWorks, CATIA, Creo)</li>
-                    <li>CAD Model Preparation for Simulation</li>
-                </ul>
-            </div>
-            
-            <div class="skills-section">
-                <h2 class="section-title">Scripting & Automation</h2>
-                <ul class="software-skills-list">
-                    <li>Python Scripting for Simulation Automation</li>
-                    <li>MATLAB for Data Analysis & Signal Processing</li>
-                    <li>Post-Processing with ParaView & HyperView</li>
-                    <li>Custom Tool Development for Simulation Pipelines</li>
-                </ul>
-            </div>
-            
-        </div>
+<div class="content">
+    <p>
+        I am writing to strongly recommend <strong>Micha Vardy</strong> for admission to your Computer Science program. 
+        I have had the privilege of supervising Micha during his tenure at Plasan, where he contributed as a data engineer 
+        and data scientist on highly complex research and engineering projects.
+    </p>
 
-        <div class="main-content">
+    <p>
+        Micha consistently demonstrates exceptional technical independence and the ability to conceptualize, design, and 
+        execute sophisticated projects with minimal supervision. In particular, he has led multiple initiatives at the 
+        intersection of materials science, ballistic simulation, and machine learning, producing results that have been 
+        recognized at major international forums.
+    </p>
 
-            <h2 class="main-section-title">Work Experience</h2>
+    <p>
+        Notably, Micha designed and implemented ballistic simulations using <strong>LS-Dyna</strong> combined with 
+        <strong>Johnson-Cook material models</strong>, accurately modeling material responses under extreme conditions. 
+        He extended these simulations with machine learning and finite element analysis prediction models to estimate 
+        material performance and critical ricochet angles. To further improve predictive accuracy, Micha developed 
+        <strong>unit box simulations</strong> derived from stress-strain curves in press, pull, and twist domains, effectively 
+        bridging empirical testing with computational modeling.
+    </p>
 
-            <div class="job">
-                <div class="job-header">
-                    <div class="date-logo-container">
-                        <div class="job-dates">06.22 - Present</div>
-                        <div class="company-logo">
-                            <img src="http://172.24.240.1:8000/tufin.png" alt="Tufin">
-                        </div>
-                    </div>
-                    <div class="job-info">
-                        <h3 class="job-title">Senior CAE Simulation Engineer</h3>
-                        <p class="company"><a href="https://www.tufin.com" target="_blank">Tufin</a></p>
-                        <ul class="job-description">
-                            <li>Developed AI-driven assistants using LLMs for intelligent workflow integration</li>
-                            <li>Built classification engines and language interfaces for structured querying of technical databases</li>
-                            <li>Implemented customer risk scoring and churn prediction using gradient boosting techniques</li>
-                            <li>Integrated OpenAI/Anthropic APIs into enterprise security software workflows</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-            <div class="job">
-                <div class="job-header">
-                    <div class="date-logo-container">
-                        <div class="job-dates">06.18 - 06.22</div>
-                        <div class="company-logo">
-                            <img src="http://172.24.240.1:8000/plasan.png" alt="Plasan">
-                        </div>
-                    </div>
-                    <div class="job-info">
-                        <h3 class="job-title">CAE Engineer – LS-DYNA & Structural Dynamics</h3>
-                        <p class="company"><a href="https://plasan.com" target="_blank">Plasan</a></p>
-                        <ul class="job-description">
-                            <li>Led high-fidelity ballistic impact and blast simulations using <strong>LS-DYNA</strong></li>
-                            <li>Built and validated detailed FE models of vehicle armor systems</li>
-                            <li>Designed and executed test programs for simulation validation (impact, vibration, dynamic loads)</li>
-                            <li>Performed sensitivity studies and model correlation across multiple load cases</li>
-                            <li>Collaborated with design and materials teams to guide composite structure design</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-            <div class="job">
-                <div class="job-header">
-                    <div class="date-logo-container">
-                        <div class="job-dates">2016 - 2018</div>
-                        <div class="company-logo">
-                            <img src="https://cdn.fdesign.co.il/wp-content/uploads/2017/08/shatal_logo_01.jpg" alt="Shatal Engineering">
-                        </div>
-                    </div>
-                    <div class="job-info">
-                        <h3 class="job-title">Simulation Engineer – CAE & Vibration Systems</h3>
-                        <p class="company">Shatal Engineering</p>
-                        <ul class="job-description">
-                            <li>Conducted structural vibration and durability simulations for heavy construction machinery</li>
-                            <li>Performed FE analysis on compactors, saws, and mechanical systems using <strong>Abaqus</strong> and <strong>ANSYS</strong></li>
-                            <li>Supported product development from design validation to prototype testing</li>
-                            <li>Collaborated with test engineers to correlate simulations with field data</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-            
+    <p>
+        Beyond modeling, Micha engineered a large-scale <strong>ETL pipeline</strong> for ballistic data, integrating diverse 
+        data sources and employing natural language processing to extract structured information from free-text engineer 
+        reports. This pipeline not only enhanced the efficiency of data processing but also provided the foundation for 
+        rigorous ML-driven analysis.
+    </p>
 
-            
+    <p>Micha’s work has resulted in three publications that reflect both his technical depth and his research initiative:</p>
 
+    <ul class="publications">
+        <li>
+            <a href="https://dpi-proceedings.com/destechpub.a2hosted.com/index.php/ballistics32/article/view/36135" target="_blank">
+                Further Evaluation of Critical Ricochet Angles for WHA Projectiles on Metallic Targets
+            </a> — 32nd International Symposium on Ballistics
+        </li>
+        <li>
+            <a href="https://www.researchgate.net/profile/Shannon-Ryan/publication/360699633_Adaptive_Experimental_Optimisation_for_Sample-Efficient_Armour_Design/links/63dc4d22c465a873a27e34f8/Adaptive-Experimental-Optimisation-for-Sample-Efficient-Armour-Design.pdf" target="_blank">
+                Adaptive Experimental Optimization for Sample-Efficient Armor Design
+            </a> — 35th International Symposium on Ballistics
+        </li>
+        <li>
+            <a href="https://www.sciencedirect.com/science/article/pii/S2214914723001940" target="_blank">
+                Machine Learning Assisted Calculation of Ballistic Armor Performance
+            </a> — Ordnance and Ballistics Technical Working Group Meeting
+        </li>
+    </ul>
 
-            <h2 class="main-section-title">Education</h2>
-            
-            <div class="education-item">
-                <div class="education-header">
-                    <div class="education-icon">
-                        <img src="http://172.24.240.1:8000/tau.png" alt="Tel Aviv University">
-                    </div>
-                    <div class="education-info">
-                        <h3>Tel Aviv University</h3>
-                        <p>Bachelor of Applied Science (B.A.Sc.)</p>
-                        <p>Mechanical Engineering</p>
-                        <p>2012 - 2016</p>
-                    </div>
-                </div>
-            </div>
+    <p>
+        In all these projects, Micha displayed remarkable initiative and drive. He consistently identified gaps in methodology, 
+        proposed novel solutions, and executed them independently, often exceeding expectations for his role. His ability 
+        to combine deep technical knowledge with practical implementation makes him exceptionally well-prepared for 
+        graduate-level study in Computer Science.
+    </p>
 
+    <p>
+        I am confident that Micha will excel in your program, bringing both intellectual rigor and creative problem-solving 
+        to his studies and research. He is among the most capable and self-motivated engineers I have supervised, and I 
+        recommend him without reservation.
+    </p>
+</div>
 
+<div class="signature">
+    <p>Sincerely,</p>
+    <p><strong>Natav Yatom, PhD</strong></p>
+    <p>Head of R&D, Plasan</p>
+    <p><a href="https://www.linkedin.com/in/natav-yatom-b3391666/" target="_blank">https://www.linkedin.com/in/natav-yatom-b3391666/</a></p>
+</div>
 
-            <h2 class="main-section-title">Publications</h2>
-            
-            <ul class="publications-list">
-                <li>
-                    <a href="https://dpi-proceedings.com.destechpub.a2hosted.com/index.php/ballistics32/article/view/36135" target="_blank">Further Evaluation of Critical Ricochet Angles for WHA Projectiles on Metallic Targets</a>
-                    <span class="venue">— 32nd International Symposium on Ballistics</span>
-                </li>
-                <li>
-                    <a href="https://www.researchgate.net/profile/Shannon-Ryan/publication/360699633_Adaptive_Experimental_Optimisation_for_Sample-Efficient_Armour_Design/links/63dc4d22c465a873a27e34f8/Adaptive-Experimental-Optimisation-for-Sample-Efficient-Armour-Design.pdf" target="_blank">Adaptive Experimental Optimization for Sample-Efficient Armor Design</a>
-                    <span class="venue">— 35th International Symposium on Ballistics</span>
-                </li>
-                <li>
-                    <a href="https://www.sciencedirect.com/science/article/pii/S2214914723001940" target="_blank">Machine Learning Assisted Calculation of Ballistic Armor Performance</a>
-                    <span class="venue">— Ordnance and Ballistics Technical Working Group Meeting</span>
-                </li>
-            </ul>
-        </div>
-    </div>
 </body>
 </html>
